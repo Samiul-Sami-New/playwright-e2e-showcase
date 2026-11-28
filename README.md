@@ -6,7 +6,7 @@ A production-style test suite built with **Playwright + TypeScript**. It covers 
 
 **📊 Live test report: https://samiul-sami-new.github.io/playwright-e2e-showcase/**
 
-<!-- REPORT_SCREENSHOT -->
+![Playwright HTML report: 39 passed across Chromium, Firefox, WebKit and API](docs/report.png)
 
 ## What is tested
 | Area | Site / API | Tests |
