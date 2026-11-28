@@ -1,0 +1,21 @@
+{
+  "name": "playwright-e2e-showcase",
+  "version": "1.0.0",
+  "description": "Playwright E2E + API test suite with Page Object Model, cross-browser runs and CI reports on GitHub Pages",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=chromium --project=firefox --project=webkit",
+    "test:api": "playwright test --project=api",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "author": "Sami",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
